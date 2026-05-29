@@ -1,0 +1,21 @@
+body {
+  margin: 0;
+  background: #111;
+  color: white;
+  font-family: Arial;
+}
+
+.container {
+  padding: 20px;
+}
+
+.videos {
+  display: flex;
+  gap: 20px;
+}
+
+video {
+  width: 45%;
+  border: 3px solid white;
+  border-radius: 10px;
+}
